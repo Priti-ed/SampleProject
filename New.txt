@@ -1,2 +1,0 @@
-This test file
-check new content with file
